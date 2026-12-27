@@ -59,7 +59,7 @@ An autonomous **AI-powered GitHub Pull Request Code Review & Security Platform**
 ## Project Structure
 
 ```text
-ai-code-review-bot/
+codeguard-ai/
 ├── apps/
 │   ├── api/                        # Python + FastAPI backend
 │   │   ├── app/
